@@ -47,3 +47,4 @@ mutual_info.xlsx
 
 # Temporary files
 ~$*
+data/wtbdata_245days.csv
